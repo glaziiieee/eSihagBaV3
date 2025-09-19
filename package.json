@@ -1,0 +1,34 @@
+{
+  "name": "blockchain-transaction-tracker",
+  "version": "1.0.0",
+  "description": "Blockchain Transaction Tracking System on Internet Computer Protocol",
+  "main": "src/backend/main.mo",
+  "scripts": {
+    "deploy": "dfx deploy --network ic",
+    "deploy:backend": "dfx deploy --network ic backend",
+    "deploy:frontend": "cd frontend && npm run build && cd .. && dfx deploy --network ic frontend",
+    "deploy:mainnet": "bash deploy_mainnet.sh",
+    "deploy:mainnet:windows": "deploy_mainnet.bat",
+    "generate": "dfx generate",
+    "test": "dfx canister --network ic call backend healthCheck",
+    "status": "dfx canister --network ic status",
+    "wallet:balance": "dfx wallet --network ic balance",
+    "upgrade": "dfx deploy --network ic --upgrade-unchanged",
+    "dev": "cd frontend && npm run watch"
+  },
+  "keywords": [
+    "icp",
+    "blockchain",
+    "transaction",
+    "tracking",
+    "motoko"
+  ],
+  "author": "Blockchain Transaction Tracker Team",
+  "license": "MIT",
+  "dependencies": {
+    "@dfinity/agent": "^1.1.0",
+    "@dfinity/candid": "^1.1.0",
+    "@dfinity/identity": "^1.1.0",
+    "@dfinity/principal": "^1.1.0"
+  }
+}

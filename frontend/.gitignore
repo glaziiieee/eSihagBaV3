@@ -1,0 +1,7 @@
+node_modules/
+*.log
+.DS_Store
+app.js
+app.js.map
+types.js
+types.js.map
